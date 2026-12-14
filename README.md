@@ -829,6 +829,6 @@ Note that **ViennaRNA** has its own copyright attached
 
 
 ## Citation
-If you use this tool, please cite the iGEM Aarhus University 2026 team and ViennaRNA:
+If you use this tool, please cite Henrik Mengkrogen on behalf of the Aarhus university iGEM team 2026 and ViennaRNA:
 
 Lorenz, R. et al. (2011). ViennaRNA Package 2.0. *Algorithms for Molecular Biology*, 6:26.
